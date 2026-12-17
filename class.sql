@@ -17,5 +17,5 @@ CREATE TABLE products(
     product_id INT,
     product_name VARCHAR(50),
     price DOUBLE,
-    quantity 
+    quantity e
 );
