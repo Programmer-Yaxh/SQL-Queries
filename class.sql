@@ -16,5 +16,5 @@ CREATE TABLE Employees(
 CREATE TABLE products(
     product_id INT,
     product_name VARCHAR(50),
-    price DOUBLE
+    price DOUBLE,
 );
