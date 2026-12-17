@@ -8,5 +8,5 @@ CREATE TABLE Students(
 );
 CREATE TABLE Employees(
     emp_id INT,
-    emp_name
+    emp_name VARCHAR
 );
