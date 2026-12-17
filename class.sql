@@ -19,3 +19,4 @@ CREATE TABLE products(
     price DOUBLE,
     quantity INT
 );
+
