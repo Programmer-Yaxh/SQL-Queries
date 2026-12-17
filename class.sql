@@ -6,4 +6,4 @@ CREATE TABLE Students(
     age INT,
     course VARCHAR(30)
 );
-crea
+CREATE Table
