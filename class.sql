@@ -37,3 +37,4 @@ ALTER TABLE Employees MODIFY salary DECIMAL(10,2);
 
 SHOW TABLES;
 DESC Students;
+DESC Students;
