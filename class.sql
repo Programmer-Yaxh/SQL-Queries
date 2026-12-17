@@ -12,3 +12,4 @@ CREATE TABLE Employees(
     salary DOUBLE,
     department VARCHAR(30)
 );
+
