@@ -33,6 +33,7 @@ ALTER TABLE Students ADD COLUMN date_of_birth DATE;
 
 ALTER TABLE Students MODIFY student_name VARCHAR(100);
 
-ALTER TABLE Employees MODIFY salary 
+ALTER TABLE Employees MODIFY salary DECIMAL
+
 SHOW TABLES;
 DESC Students;
