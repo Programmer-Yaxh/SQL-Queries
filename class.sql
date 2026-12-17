@@ -20,4 +20,4 @@ CREATE TABLE products(
     quantity INT
 );
 
-CREATE 
+CREATE TABLE 
