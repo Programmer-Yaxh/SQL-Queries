@@ -14,5 +14,5 @@ CREATE TABLE Employees(
 );
 
 CREATE TABLE products(
-    product_
+    product_id
 );
