@@ -24,5 +24,5 @@ CREATE TABLE Customers(
     customer_id INT,
     customer_name VARCHAR(50),
     email VARCHAR(20),
-    
+    phone
 );
