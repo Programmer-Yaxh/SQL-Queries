@@ -9,5 +9,5 @@ CREATE TABLE Students(
 CREATE TABLE Employees(
     emp_id INT,
     emp_name VARCHAR(50),
-    salary 
+    salary D
 );
