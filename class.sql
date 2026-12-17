@@ -43,4 +43,4 @@ SHOW TABLES;
 DESC Students;
 DESC Employees;
 
-DROP TABLE 
+DROP TABLE Produucts;
