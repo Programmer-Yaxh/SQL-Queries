@@ -45,4 +45,4 @@ DESC Employees;
 
 DROP TABLE Products;
 DROP TABLE Employees;
-DROP DATABASE Sc;
+DROP DATABASE School;
