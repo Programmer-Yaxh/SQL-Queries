@@ -42,3 +42,4 @@ ALTER TABLE students DROP COLUMN st_address;
 SHOW TABLES;
 DESC Students;
 DESC Employees;
+
