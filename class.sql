@@ -14,5 +14,5 @@ CREATE TABLE Employees(
 );
 
 CREATE TABLE products(
-    
+    produ
 );
