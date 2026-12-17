@@ -26,3 +26,4 @@ CREATE TABLE Customers(
     email VARCHAR(20),
     phone_number INT
 );
+
