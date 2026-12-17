@@ -20,4 +20,4 @@ CREATE TABLE products(
     quantity INT
 );
 
-CREATE TABLE Custom
+CREATE TABLE Customers
