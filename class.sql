@@ -30,6 +30,6 @@ CREATE TABLE Customers(
 ALTER TABLE Students ADD COLUMN st_address VARCHAR(100);
 
 ALTER TABLE Students ADD COLUMN date_of_birth DATE;
-ALTER TABLE Students MODIFY
+ALTER TABLE Students MODIFY 
 SHOW TABLES;
 DESC Students;
