@@ -13,4 +13,4 @@ CREATE TABLE Employees(
     department VARCHAR(30)
 );
 
-CREATE TABLE product
+CREATE TABLE products
