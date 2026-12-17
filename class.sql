@@ -31,3 +31,4 @@ ALTER TABLE Students ADD COLUMN st_address VARCHAR(100);
 
 SHOW TABLES;
 DESC Students;
+
