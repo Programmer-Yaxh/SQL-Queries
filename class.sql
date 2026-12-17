@@ -7,5 +7,6 @@ CREATE TABLE Students(
     course VARCHAR(30)
 );
 CREATE TABLE Employees(
-    emp_id INT
+    emp_id INT,
+    
 );
