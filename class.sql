@@ -1,2 +1,2 @@
 CREATE DATABASE School;
-use
+USE
