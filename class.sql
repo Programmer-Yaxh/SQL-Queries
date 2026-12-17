@@ -27,4 +27,4 @@ CREATE TABLE Customers(
     phone_number INT
 );
 
-ALTER TABLE Students ADD COLUMN address VARCHAR(1000)
+ALTER TABLE Students ADD COLUMN address VARCHAR(100)
