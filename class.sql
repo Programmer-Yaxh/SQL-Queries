@@ -10,5 +10,5 @@ CREATE TABLE Employees(
     emp_id INT,
     emp_name VARCHAR(50),
     salary DOUBLE,
-    dep
+    depar
 );
