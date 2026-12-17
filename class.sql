@@ -4,5 +4,5 @@ CREATE TABLE Students(
     student_id INT,
     student_name VARCHAR(50),
     age INT,
-    course VARCHAR()
+    course VARCHAR(30)
 );
