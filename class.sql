@@ -1,2 +1,3 @@
 CREATE DATABASE School;
 USE School;
+CREATE table 
