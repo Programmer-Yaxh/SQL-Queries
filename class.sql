@@ -21,6 +21,5 @@ CREATE TABLE products(
 );
 
 CREATE TABLE Customers(
-    customer_id,
-    
+    customer_id 
 );
