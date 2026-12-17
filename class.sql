@@ -46,3 +46,4 @@ DESC Employees;
 DROP TABLE Products;
 DROP TABLE Employees;
 DROP DATABASE School;
+DROP DATABASE School;
