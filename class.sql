@@ -2,5 +2,5 @@ CREATE DATABASE School;
 USE School;
 CREATE TABLE Students(
     student_id INT,
-    student_name
+    student_name VARCHAR
 );
