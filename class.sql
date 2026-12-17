@@ -37,7 +37,7 @@ ALTER TABLE Employees MODIFY salary DECIMAL(10,2);
 
 ALTER TABLE Students RENAME COLUMN course TO course_name;
 
-
+alter 
 SHOW TABLES;
 DESC Students;
 DESC Employees;
