@@ -23,5 +23,5 @@ CREATE TABLE products(
 CREATE TABLE Customers(
     customer_id INT,
     customer_name VARCHAR,
-    email
+    email 
 );
