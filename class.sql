@@ -44,4 +44,4 @@ DESC Students;
 DESC Employees;
 
 DROP TABLE Products;
-DROP TABLE Products;
+DROP TABLE Employee;
