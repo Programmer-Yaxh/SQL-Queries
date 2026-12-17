@@ -27,4 +27,4 @@ CREATE TABLE Customers(
     phone_number INT
 );
 
-ALTER TABLE student 
+ALTER TABLE Student 
