@@ -29,6 +29,6 @@ CREATE TABLE Customers(
 
 ALTER TABLE Students ADD COLUMN st_address VARCHAR(100);
 
-ALTER TABLE Students ADD 
+ALTER TABLE Students ADD Col
 SHOW TABLES;
 DESC Students;
