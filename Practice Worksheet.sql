@@ -58,4 +58,4 @@ WHERE marks>80;
 
 SELECT * 
 FROM students
-WHERE fees<=1
+WHERE fees<=15000
