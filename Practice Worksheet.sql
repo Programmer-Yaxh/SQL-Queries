@@ -24,7 +24,7 @@ ALTER TABLE students DROP COLUMN Email;
 INSERT INTO students VALUES
     (1,"Rahul",20,"Delhi","BCA",15000,85),
     (2,"Aman",21,"Noida","BBA",12000,72),
-    (3,"Priya",19,"","BCA",15000,85),
+    (3,"Priya",19,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
