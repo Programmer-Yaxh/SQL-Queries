@@ -54,4 +54,4 @@ WHERE city="Delhi";
 
 SELECT * 
 FROM students
-WHERE marks>80
+WHERE marks>80;
