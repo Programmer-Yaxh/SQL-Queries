@@ -28,7 +28,7 @@ INSERT INTO students VALUES
     (4,"Neha",22,"Gurgaon","MCA",20000,65),
     (5,"Rohit",20,"Noida","BBA",12000,78),
     (6,"Simran",21,"Delhi","MCA",20000,88),
-    (7,"Karan",23,"Gurgaon","BCA",15000,85),
+    (7,"Karan",23,"Gurgaon","BCA",15000,60),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
