@@ -39,4 +39,4 @@ UPDATE students SET city="Mumbai" WHERE Name="Rahul";
 
 DELETE FROM students WHERE Student_id=5;
 
-UPDATE students SET marks=
+UPDATE students SET marks=marks+5
