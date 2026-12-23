@@ -54,4 +54,4 @@ WHERE city="Delhi";
 
 SELECT * 
 FROM students
-WHERE 
+WHERE marks
