@@ -1,4 +1,4 @@
--- DDL COMMANDS (SEC-A)
+-- DDL Co (SEC-A)
 CREATE DATABASE College;
 USE college;
 CREATE TABLE Students(
