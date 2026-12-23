@@ -52,4 +52,4 @@ SELECT *
 FROM students
 WHERE city="Delhi";
 
-SELE
+SELECT
