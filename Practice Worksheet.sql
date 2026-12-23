@@ -32,3 +32,4 @@ INSERT INTO students VALUES
     (8,"Pooja",19,"Delhi","BBA",12000,95);
 
 INSERT INTO students VALUES(9,"Vikash",22,"Delhi","BCA",15000,75);
+
