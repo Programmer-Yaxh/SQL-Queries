@@ -1,5 +1,6 @@
 -- DDL COMMANDS (SEC-A)
 CREATE DATABASE College;
 CREATE TABLE Students(
-    Student_id INT,''
+    Student_id INT,
+    
 );
