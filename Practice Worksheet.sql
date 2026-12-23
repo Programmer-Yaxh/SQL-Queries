@@ -7,5 +7,5 @@ CREATE TABLE Students(
     City VARCHAR(40),
     Course VARCHAR(20),
     Fees DOUBLE,
-    
+    Marks
 );
