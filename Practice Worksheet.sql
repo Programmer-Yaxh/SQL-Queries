@@ -30,4 +30,3 @@ INSERT INTO students VALUES
     (6,"Simran",21,"Delhi","MCA",20000,88),
     (7,"Karan",23,"Gurgaon","BCA",15000,60),
     (8,"Pooja",19,"Delhi","BBA",12000,95);
-
