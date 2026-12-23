@@ -10,3 +10,4 @@ CREATE TABLE Students(
     Fees DOUBLE,
     Marks INT
 );
+
