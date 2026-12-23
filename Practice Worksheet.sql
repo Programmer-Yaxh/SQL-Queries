@@ -18,4 +18,4 @@ FROM students;
 
 ALTER TABLE students MODIFY Name VARCHAR(100);
 
-ALTER TABLE student DRO
+ALTER TABLE student DROP 
