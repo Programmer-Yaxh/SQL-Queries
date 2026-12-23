@@ -11,4 +11,4 @@ CREATE TABLE Students(
     Marks INT
 );
 
-ALTER TABLE students ADD COLU
+ALTER TABLE students ADD COLUMN
