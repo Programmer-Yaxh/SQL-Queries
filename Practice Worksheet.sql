@@ -48,3 +48,4 @@ FROM students;
 SELECT Name, city, course
 FROM students;
 
+SELECT
