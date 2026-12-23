@@ -1,6 +1,6 @@
 -- DDL COMMANDS (SEC-A)
 CREATE DATABASE College;
-USE college
+USE college;
 CREATE TABLE Students(
     Student_id INT,
     Name VARCHAR(50),
