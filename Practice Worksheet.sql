@@ -35,3 +35,4 @@ INSERT INTO students VALUES(9,"Vikash",22,"Delhi","BCA",15000,75);
 
 UPDATE students SET Fees=18000 WHERE Course="BCA";
 
+S
