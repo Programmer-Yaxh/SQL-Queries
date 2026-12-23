@@ -1,5 +1,5 @@
 -- DDL COMMANDS (SEC-A)
 CREATE DATABASE College;
 CREATE TABLE Students(
-    Student_id
+    Student_id 
 );
