@@ -11,4 +11,4 @@ CREATE TABLE Students(
     Marks INT
 );
 
-ALTER TABLE students
+ALTER TABLE students ADD COLU
