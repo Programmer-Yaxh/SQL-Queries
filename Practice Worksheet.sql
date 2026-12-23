@@ -43,4 +43,4 @@ UPDATE students SET marks=marks+5 WHERE name="Priya";
 
 -- DQL Commands (Sec-C)
 SELECT * 
-FROM 
+FROM St
