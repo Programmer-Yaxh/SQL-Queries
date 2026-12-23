@@ -16,3 +16,4 @@ ALTER TABLE students ADD COLUMN Email VARCHAR(20);
 SELECT *
 FROM students;
 
+ALTER TABLE 
