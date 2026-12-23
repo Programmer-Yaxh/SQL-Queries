@@ -20,4 +20,4 @@ ALTER TABLE students MODIFY Name VARCHAR(100);
 
 ALTER TABLE students DROP COLUMN Email;
 
--- DML Ca(SEC-B)
+-- DML Cammands(SEC-B)
