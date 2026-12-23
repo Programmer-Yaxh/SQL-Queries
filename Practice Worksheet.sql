@@ -14,4 +14,4 @@ CREATE TABLE Students(
 ALTER TABLE students ADD COLUMN Email VARCHAR(20);
 
 SELECT *
- FROM students;
+FROM students;
