@@ -1,1 +1,1 @@
--- DDL COMMAN
+-- DDL COMMAND
