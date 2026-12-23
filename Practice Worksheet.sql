@@ -54,3 +54,4 @@ WHERE city="Delhi";
 
 SELECT * 
 FROM students
+where
