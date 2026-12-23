@@ -45,4 +45,4 @@ UPDATE students SET marks=marks+5 WHERE name="Priya";
 SELECT * 
 FROM students;
 
-SELECT
+SELECT Name ,
