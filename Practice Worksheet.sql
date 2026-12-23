@@ -37,4 +37,4 @@ UPDATE students SET Fees=18000 WHERE Course="BCA";
 
 UPDATE students SET city="Mumbai" WHERE Name="Rahul";
 
-DELETE FROM students WHERE Student_id=
+DELETE FROM students WHERE Student_id=5;
