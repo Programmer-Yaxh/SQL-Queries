@@ -53,4 +53,4 @@ FROM students
 WHERE city="Delhi";
 
 SELECT * 
-FROM stude
+FROM students
