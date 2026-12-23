@@ -5,4 +5,5 @@ CREATE TABLE Students(
     Name VARCHAR(50),
     Age INT,
     City VARCHAR(40),
+    
 );
