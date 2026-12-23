@@ -56,4 +56,4 @@ SELECT *
 FROM students
 WHERE marks>80;
 
-SELECT
+SELECT 
