@@ -18,3 +18,4 @@ FROM students;
 
 ALTER TABLE students MODIFY Name VARCHAR(100);
 
+AL
