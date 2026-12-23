@@ -23,7 +23,7 @@ ALTER TABLE students DROP COLUMN Email;
 -- DML Cammands(SEC-B)
 INSERT INTO students VALUES
     (1,"Rahul",20,"Delhi","BCA",15000,85),
-    (2,"Rahul",20,"Delhi","BCA",15000,85),
+    (2,"",20,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
     (1,"Rahul",20,"Delhi","BCA",15000,85),
