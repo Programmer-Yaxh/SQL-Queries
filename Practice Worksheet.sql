@@ -57,3 +57,4 @@ FROM students
 WHERE marks>80;
 
 SELECT * 
+FROM students
