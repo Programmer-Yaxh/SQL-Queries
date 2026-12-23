@@ -37,4 +37,4 @@ UPDATE students SET Fees=18000 WHERE Course="BCA";
 
 UPDATE students SET city="Mumbai" WHERE Name="Rahul";
 
-DW
+DELETE FRO
