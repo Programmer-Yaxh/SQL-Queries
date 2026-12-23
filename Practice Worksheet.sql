@@ -49,4 +49,4 @@ SELECT Name, city, course
 FROM students;
 
 SELECT * FROM students
-WHERE 
+WHERE city="Delhi"
