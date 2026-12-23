@@ -11,4 +11,4 @@ CREATE TABLE Students(
     Marks INT
 );
 
-ALTER TA
+ALTER TABLE 
