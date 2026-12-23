@@ -33,4 +33,4 @@ INSERT INTO students VALUES
 
 INSERT INTO students VALUES(9,"Vikash",22,"Delhi","BCA",15000,75);
 
-UPDATE student SET Fees=18000 WHERE BCA
+UPDATE student SET Fees=18000 WHERE 
