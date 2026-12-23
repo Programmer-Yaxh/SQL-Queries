@@ -42,4 +42,4 @@ DELETE FROM students WHERE Student_id=5;
 UPDATE students SET marks=marks+5 WHERE name="Priya";
 
 -- DQL Commands (Sec-C)
-SELECT 
+SELECT * Fr
