@@ -1,2 +1,2 @@
 -- DDL COMMANDS (SEC-A)
-drop 
+drop data
