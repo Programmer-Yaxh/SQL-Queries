@@ -12,3 +12,4 @@ CREATE TABLE Students(
 );
 
 ALTER TABLE students ADD COLUMN Email VARCHAR(20);
+
