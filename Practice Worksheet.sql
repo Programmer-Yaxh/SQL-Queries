@@ -20,4 +20,4 @@ ALTER TABLE students MODIFY Name VARCHAR(100);
 
 ALTER TABLE students DROP COLUMN Email;
 
--- SECTION-B
+-- SEC-B
