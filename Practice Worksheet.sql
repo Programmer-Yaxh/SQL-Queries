@@ -1,3 +1,3 @@
 -- DDL COMMANDS (SEC-A)
 CREATE DATABASE College;
-CREATE TABLE Students(Student)
+CREATE TABLE Students(Student_id)
