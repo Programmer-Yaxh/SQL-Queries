@@ -6,5 +6,6 @@ CREATE TABLE Students(
     Age INT,
     City VARCHAR(40),
     Course VARCHAR(20),
-    Fees DOUBLE
+    Fees DOUBLE,
+    
 );
