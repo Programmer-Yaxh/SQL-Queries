@@ -22,5 +22,5 @@ ALTER TABLE students DROP COLUMN Email;
 
 -- DML Cammands(SEC-B)
 INSERT INTO students VALUES(
-    1,
+    1
 );
